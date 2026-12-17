@@ -62,7 +62,8 @@ management, and algorithms, learned from the ground up.
   <a href="https://github.com/dsotogc/42_get_next_line"><img src="https://img.shields.io/badge/get__next__line-00599C?style=flat-square&logo=c&logoColor=white" alt="get_next_line" /></a>
   <a href="https://github.com/dsotogc/42_push_swap"><img src="https://img.shields.io/badge/push__swap-00599C?style=flat-square&logo=c&logoColor=white" alt="push_swap" /></a>
   <a href="https://github.com/dsotogc/42_python_modules"><img src="https://img.shields.io/badge/python__modules-3776AB?style=flat-square&logo=python&logoColor=white" alt="python_modules" /></a>
-  <a href="https://github.com/dsotogc/42_a-maze-ing"><img src="https://img.shields.io/badge/A--MAZE--ING-3776AB?style=flat-square&logo=python&logoColor=white" alt="A-MAZE-ING" /></a>
+  <a href="https://github.com/dsotogc/42_a-maze-ing"><img src="https://img.shields.io/badge/A--Maze--ing-3776AB?style=flat-square&logo=python&logoColor=white" alt="A-Maze-ing" /></a>
+  <a href="https://github.com/dsotogc/42_fly-in"><img src="https://img.shields.io/badge/Fly--in-3776AB?style=flat-square&logo=python&logoColor=white" alt="Fly-in" /></a>
 </p>
 
 <br/>
